@@ -190,3 +190,4 @@ Nothing leaves your computer. Recordings, the library, projects and settings are
 ## License
 **GPL-3.0**: see [LICENSE](LICENSE). You may use, study, change and share Bartimaeus. If you share a changed version, it must stay open source under the same license.
 # Bartimaeus
+# Bartimaeus

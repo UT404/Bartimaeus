@@ -1,0 +1,45 @@
+# Changelog
+
+- **v2.6.8**: Image → sound: the picture you used becomes the album art of the new sound (Library and exported WAVs).
+- **v2.6.7**: ♪ Tone waveform menu: Sine, Square, Saw, Triangle (alias-free); the fundamental still lands on the cursor. Fix: no ghost of old sound on the meters when you come back to the window.
+- **v2.6.6**: Spectrum axis ends labelled 20 and 20k (exactly the range of human hearing).
+- **v2.6.5**: Hover tips on by default. README: Brave setup and a recording-quality section.
+- **v2.6.4**: Log / Linear frequency axis for the Spectrum and Spectrogram (one switch for both, so they stay lined up).
+- **v2.6.3**: Every graph has a tiny ❄ Freeze icon in its corner; it stops just that picture while measuring and history carry on. Hover still works on a frozen Spectrum. Library: Image → sound results get their own Image sounds tab. Fix: Spectrum no longer blank after switching light/dark.
+- **v2.6.2**: Image → sound fills the whole Spectrogram by default (20 Hz – 20 kHz); Lowest / Highest still adjustable. Not mirrored when scrolling left to right; made at -6 dBFS so the meters stay out of the red.
+- **v2.6.1**: Stereo by frequency is now a slim strip under the Stereo meter.
+- **v2.6.0**: Producer tools: Reference track with level-matched A/B and an average-tone overlay on the Spectrum; Stereo by frequency; Tuner; Mono check; PLR / PSR dynamics in Levels. Repo package: GPL-3.0 license, screenshots.
+- **v2.5.3**: ♪ Tone: up-down sets the volume, so the tone peaks right where your cursor is (max -3 dBFS). Spectrogram scrolls left to right by default.
+- **v2.5.2**: Scale button has a third option, Hz + Notes: Hz on the bottom, notes along the top (Spectrogram and rotated Spectrum: notes on the other side).
+- **v2.5.1**: Note scale labels never overlap: every note when there is room, otherwise C D E G A, then C E G, then just C.
+- **v2.5.0**: Every meter has a tiny enlarge icon in its top-left corner (replaces double-click). Esc shrinks it back.
+- **v2.4.1**: Lissajous is now rotated like a mixing meter: mono is a vertical line, stereo width spreads sideways, out-of-phase goes horizontal.
+- **v2.4.0**: Spectrum: ♪ Tone button plays and sweeps a note anywhere (even while audio plays); Scale toggle shows Hz or every musical note; note names as ABC or Do Re Mi. Image → sound: turns a picture into audio that draws it on the Spectrogram. Oscilloscope goes up to 500 ms (200 ms default).
+- **v2.3.0**: Quality check: proves whether a recording is a bit-perfect copy of the original, and explains any difference. Recording runs on the audio thread (no dropouts when the screen is busy). Spectrum: hover for frequency/note, click and drag for a test tone.
+- **v2.2.0**: DAW projects, each with its own sounds. Send a whole recording from the Library (→ DAW) or a highlighted part from the Editor (→ DAW project).
+- **v2.1.0**: Simple mode removed: the full app is always shown. "Studio" renamed to DAW.
+- **v2.0.1**: auto-tag now sits with the name and Art box, before the mini player.
+- **v2.0.0**: Mini player always visible in the top bar, with album art and file name, and it keeps your last song (even after restarting). Simple mode (default) with plain words and a friendly level meter; Pro mode shows every graph and setting. New "Make a song" studio: drag recordings onto tracks, move, shorten, cut, copy, set each track's volume, then Save my song into your Library. Louder / Quieter buttons in the Editor.
+- **v1.13.1**: Hover any Levels number (PEAK, MAX, TP MAX, RMS, LUFS, LRA, CORR) or bar to see what it means and what a good value is.
+- **v1.13.0**: Mini player next to the name field: when a track is playing on another screen you can play/pause, stop and click its waveform to jump anywhere.
+- **v1.12.1**: BPM and Key removed for now (not shown, not imported, not written to exports).
+- **v1.12.0**: Export folder: pick it once and every export saves straight there. Remembered between sessions. Falls back to Downloads in browsers that block it (Brave by default).
+- **v1.11.0**: Shorter Help. Right-click the Library column headers to show/hide fields (Year, Comment, File name…). New File name column. Kid3-style "File name from tags" and "Tags from file name". Importing reads existing tags and cover art (WAV ID3/INFO, MP3 ID3). Exports are named by File name. Editor Save button turns red while you have unsaved changes.
+- **v1.10.2**: Expanding/shrinking a graph (double-click) never clears the Waveform or Spectrogram. Both keep their history and keep filling in while you are on another screen.
+- **v1.10.1**: Fix: Waveform and Spectrogram keep their picture when switching light/dark, resizing the window, changing screens or flipping scroll direction. Paused meters stay visible after a theme switch.
+- **v1.10.0**: Oscilloscope: time window 5–100 ms, Freeze button, millisecond scale. Slimmer Waveform (¼ height). Spectrogram scroll direction button.
+- **v1.9.0**: Light/dark mode. Reset settings to defaults; all settings remembered. Edit tags right in the Library. Tags from title (Kid3 style) + auto-tag. Album art column, art slot next to the name, art in the Editor. Exports write ID3v2 only (no other tags, no auto year). Crash-safe: recordings save while recording, unsaved edits and your last screen come back after a crash.
+- **v1.8.0**: Help guide (? button or H), Hover tips mode, styled gain box. Save clip: 1:00–5:00 in 15 s steps, default 3:00. Editor keeps your zoom after cuts. Esc always closes Help. Default export is now 32-bit float.
+- **v1.7.0**: Rotate the Spectrum so it lines up with the Spectrogram, with 0 dB on the left or right. Spectrum controls are now buttons on the panel.
+- **v1.6.0**: Recording time ruler in the Waveform from the moment you hit Rec. Frequency scale on the Spectrogram.
+- **v1.5.0**: Loopback… panel: detects BlackHole, one-click Use BlackHole, built-in setup guide.
+- **v1.4.1**: Save clip goes to the Library only. Version number + what's new.
+- **v1.4.0**: Channel picker for audio interfaces with loopback (e.g. Ch 3-4).
+- **v1.3.0**: Input gain slider. Apply gain (dB) in the Editor.
+- **v1.2.0**: 3-Band waveforms (Rekordbox style). Zoomable Library waveforms.
+- **v1.1.0**: Loopback devices listed first, sample-rate matching, bit-exact 24-bit export.
+- **v1.0.0**: Renamed Bartimaeus. Name field, Library, Editor, ID3 tags, export to folder.
+- **v0.3.1**: Clear error messages when capture is blocked.
+- **v0.3.0**: Show/hide meters, 60 s clip buffer, recording, WAV export.
+- **v0.2.0**: Full meter set: waveform, loudness history, true peak, LRA, stereo modes.
+- **v0.1.0**: First version: levels, spectrum, spectrogram, scope, stereo.

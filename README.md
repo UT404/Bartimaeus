@@ -3,23 +3,25 @@
 **A free, open-source pro audio visualizer that runs in your browser.**
 One HTML file. No install, no account, nothing leaves your computer.
 
+> **Beta software.** Bartimaeus is still in development, so some features may not work fully yet. Export anything you want to keep, and please report problems you find.
+
 See your sound like a pro: levels, loudness, spectrum, spectrogram, oscilloscope, stereo, tuner and more, live, from anything your computer plays. Record what you hear bit-perfect, then tag, trim and arrange it.
 
 ![Bartimaeus meters](docs/screenshots/meters.png)
 
 ## Quick start
 1. Download this repo and open **`index.html`** in **Brave**, Chrome or Edge.
-2. Pick a source: **File**, **Input** (mic or interface), **Loopback…** (your computer's sound) or **Tab**.
+2. Pick a source: **File**, **Input** (mic, interface or BlackHole) or **Tab**.
 3. Watch the meters. Press **● Rec** to record.
 4. Stuck? Press **? Help**, or hover over anything.
 
 ## Brave (recommended)
 Two one-time steps:
 - **Export folder:** enable `brave://flags/#file-system-access-api` and relaunch Brave.
-- **Computer sound:** use **Loopback…** with BlackHole (below). Brave's tab sharing is limited.
+- **Computer sound:** use BlackHole (below). Brave's tab sharing is limited.
 
 ## Record your computer's sound (cleanest)
-**Mac:** install [BlackHole 2ch](https://existential.audio/blackhole/), click **Loopback…** in the app and follow its steps.
+**Mac:** install [BlackHole 2ch](https://existential.audio/blackhole/). In **Audio MIDI Setup**, create a **Multi-Output Device** with your speakers + BlackHole and make it the Mac's output. Then pick **⟲ Loopback: BlackHole** under **Input**.
 **Audio interface with loopback:** pick it under **Input**. If it has more than 2 channels, choose the loopback pair in the **Ch** menu.
 **Windows:** VB-Cable. **Linux / Raspberry Pi:** the "Monitor of …" input.
 

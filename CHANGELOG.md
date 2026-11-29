@@ -1,5 +1,20 @@
 # Changelog
 
+- **v2.9.1**: Red clip marks removed from the Waveform.
+- **v2.9.0**: Removed the distortion setup, distortion light, THD check and test tones. If it sounds clean, it is clean; MAX on Levels still turns red at the top.
+- **v2.8.1**: Clearer distortion setup wording (Step 1 = usual range, Step 2 = your gear), result explains itself.
+- **v2.8.0**: Guided distortion setup: Step 1 sets your level with a live meter, Step 2 plays the setup file, then it checks your levels.
+- **v2.7.9**: Test tones menu and zip removed; the distortion setup file (from the Distortion button) is the only file needed.
+- **v2.7.8**: Distortion setup warns when the steady 1 kHz tone is played instead of the rising setup file.
+- **v2.7.7**: Distortion setup: shows progress, finishes even when the phone repeats the file, explains a changed source or no signal, saves the name as you type.
+- **v2.7.6**: THD with music no longer warns from a stale test-tone reading; analog distortion is the Distortion light's job.
+- **v2.7.5**: Test tones ⤓ → All test tones: one zip with every test file and a short guide.
+- **v2.7.4**: Distortion check learns your gear's built-in distortion level and only warns when it rises above it (real overload). Fix: the Spectrum was hidden behind a blank layer on startup until you hovered it.
+- **v2.7.3**: Distortion readings subtract background noise; quiet signals read "too quiet to judge"; verdicts match audibility.
+- **v2.7.2**: Distortion light: name, save and switch setups; ignores quiet-level rounding. Loopback button removed (BlackHole / interface loopback are picked under Input).
+- **v2.7.1**: Distortion light: one 30 s setup per interface, then Levels shows Clean / Edge / Distorting for anything you play, with lines on the level bars.
+- **v2.7.0**: Test tones menu: 1 kHz, 100 Hz, 10 kHz, and a stepped sweep (31 tones, 20 Hz–20 kHz) that logs frequency response and distortion at every step.
+- **v2.6.9**: Distortion check (THD button on the Spectrum): THD, THD+N, SINAD, harmonics marked, clear verdict. Test tone ⤓ downloads a 1 kHz test tone. With music: Clip watch counts input clipping and marks it red on the Waveform.
 - **v2.6.8**: Image → sound: the picture you used becomes the album art of the new sound (Library and exported WAVs).
 - **v2.6.7**: ♪ Tone waveform menu: Sine, Square, Saw, Triangle (alias-free); the fundamental still lands on the cursor. Fix: no ghost of old sound on the meters when you come back to the window.
 - **v2.6.6**: Spectrum axis ends labelled 20 and 20k (exactly the range of human hearing).

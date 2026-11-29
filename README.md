@@ -48,7 +48,7 @@ The first time you pick an input, allow the microphone prompt; that's how browse
 | **Library** | Rekordbox-style list with zoomable 3-band waveforms, ID3v2 tags, album art, Kid3-style tag/file-name tools |
 | **Editor** | Trim, cut, fade, normalize, gain, undo; export WAV 16/24/32-bit float |
 | **DAW** | Projects with their own sounds, tracks, drag/shorten/cut/duplicate, mixdown back to the Library |
-| **Fun** | ♪ Tone generator you play on the Spectrum; Image → sound (draw a picture on the Spectrogram) |
+| **Fun** | ♪ Tone generator you play on the Spectrum (sine, square, saw, triangle); Image → sound (draw a picture on the Spectrogram) |
 
 ### Reference track and A/B
 Click **Ref** on the Spectrum and load a song you love. Its average tone shows as a **dashed line**, turned to the same loudness as yours. Your own average is the **solid line**. Where yours sits lower, your mix is missing that range. **A/B** switches what you hear, level-matched, and your own track picks up where it left off.
@@ -68,7 +68,7 @@ Click **Ref** on the Spectrum and load a song you love. Its average tone shows a
 
 ## Meters
 Show or hide any meter from **Meters ▾**. Click the tiny **⤢** icon in a meter's corner to enlarge it (**Esc** shrinks it back), or the **❄** icon to freeze just that graph.
-Spectrum: Mid, L/R or Mid/Side; Log or Linear frequency axis; rotate it to line up with the Spectrogram; scale in Hz, Notes or Hz + Notes; note names as ABC or Do Re Mi.
+Spectrum and Spectrogram cover exactly the range of human hearing, 20 Hz – 20 kHz. Spectrum: Mid, L/R or Mid/Side; Log or Linear frequency axis; rotate it to line up with the Spectrogram; scale in Hz, Notes or Hz + Notes; note names as ABC or Do Re Mi.
 Oscilloscope: 5–500 ms window (200 ms default) and Freeze. Stereo: Scaled, Linear, Lissajous (mixing-meter orientation, mono = vertical).
 
 ## Sources
@@ -142,6 +142,8 @@ Tags are written as **ID3v2.3 only** (Kid3's "Tag 2"), with album art. No other 
 - Loudness readings follow ITU BS.1770 / EBU R128 closely but aren't certified.
 
 ## Changelog
+- **v2.6.7**: ♪ Tone waveform menu: Sine, Square, Saw, Triangle (alias-free); the fundamental still lands on the cursor. Fix: no ghost of old sound on the meters when you come back to the window.
+- **v2.6.6**: Spectrum axis ends labelled 20 and 20k (exactly the range of human hearing).
 - **v2.6.5**: Hover tips on by default. README: Brave setup and a recording-quality section.
 - **v2.6.4**: Log / Linear frequency axis for the Spectrum and Spectrogram (one switch for both, so they stay lined up).
 - **v2.6.3**: Every graph has a tiny ❄ Freeze icon in its corner; it stops just that picture while measuring and history carry on. Hover still works on a frozen Spectrum. Library: Image → sound results get their own Image sounds tab. Fix: Spectrum no longer blank after switching light/dark.
@@ -189,6 +191,3 @@ Nothing leaves your computer. Recordings, the library, projects and settings are
 
 ## License
 **GPL-3.0**: see [LICENSE](LICENSE). You may use, study, change and share Bartimaeus. If you share a changed version, it must stay open source under the same license.
-# Bartimaeus
-# Bartimaeus
-# Bartimaeus

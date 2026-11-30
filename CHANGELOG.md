@@ -1,5 +1,7 @@
 # Changelog
 
+- **v2.9.3**: Tab / system audio button removed. Use Input for your interface or BlackHole, or File.
+- **v2.9.2**: Editor shows the playhead when the same track is playing from the Library or mini player.
 - **v2.9.1**: Red clip marks removed from the Waveform.
 - **v2.9.0**: Removed the distortion setup, distortion light, THD check and test tones. If it sounds clean, it is clean; MAX on Levels still turns red at the top.
 - **v2.8.1**: Clearer distortion setup wording (Step 1 = usual range, Step 2 = your gear), result explains itself.

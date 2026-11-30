@@ -11,14 +11,14 @@ See your sound like a pro: levels, loudness, spectrum, spectrogram, oscilloscope
 
 ## Quick start
 1. Download this repo and open **`index.html`** in **Brave**, Chrome or Edge.
-2. Pick a source: **File**, **Input** (mic, interface or BlackHole) or **Tab**.
+2. Pick a source: **File** or **Input** (mic, interface or BlackHole).
 3. Watch the meters. Press **● Rec** to record.
 4. Stuck? Press **? Help**, or hover over anything.
 
 ## Brave (recommended)
 Two one-time steps:
 - **Export folder:** enable `brave://flags/#file-system-access-api` and relaunch Brave.
-- **Computer sound:** use BlackHole (below). Brave's tab sharing is limited.
+- **Computer sound:** use BlackHole (below).
 
 ## Record your computer's sound (cleanest)
 **Mac:** install [BlackHole 2ch](https://existential.audio/blackhole/). In **Audio MIDI Setup**, create a **Multi-Output Device** with your speakers + BlackHole and make it the Mac's output. Then pick **⟲ Loopback: BlackHole** under **Input**.
